@@ -6,8 +6,8 @@
 // 紀錄會留在佇列裡，下次開APP會自動重試。
 // ============================================
 
-const SUPABASE_URL = "https://aygmjghdqcgjkcqmlqqg.supabase.co";
-const SUPABASE_KEY = "sb_publishable_5Ri5WcljJxO2Zd6ZHzPk_A_z6__6dzM";
+const SUPABASE_URL = "https://dcuuuqpbbeiaviunrnsm.supabase.co";
+const SUPABASE_KEY = "sb_publishable_Zf8KsX-VIWktOK0h_23Ngw_QhAgyrhy";
 
 // 取得(或建立)這個裝置的識別碼
 // 目前還沒有登入系統，先用裝置自己產生、存在本機的隨機ID代替「使用者」的概念，
