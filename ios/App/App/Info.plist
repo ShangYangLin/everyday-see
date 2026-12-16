@@ -22,8 +22,18 @@
 	<string>$(MARKETING_VERSION)</string>
 	<key>CFBundleVersion</key>
 	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>See You Every Day uses the camera only when you choose to take a family photo or video for the game. Photos stay on your device.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>The microphone is used only when you choose to record a family video with sound. Recordings stay on your device.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Allows saving photos you take in the app to your library.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>See You Every Day lets you pick family photos and videos from your library to use as game cards. They stay on your device.</string>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>
